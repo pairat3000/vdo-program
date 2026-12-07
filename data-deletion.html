@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>การลบข้อมูล — VDO Program</title>
+<style>
+  body { margin: 0; font-family: "Leelawadee UI", Tahoma, sans-serif; background: #f4f5fb; color: #1c1d2b; line-height: 1.75; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 22px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .card { background: #fff; border: 1px solid #e3e5ef; border-radius: 14px; padding: 20px 24px; margin: 18px 0; }
+  .en { color: #444; }
+  a { color: #1b5fd8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>วิธีลบข้อมูล</h1>
+  <div class="card">
+    <p>VDO Program ไม่ได้เก็บข้อมูลผู้ใช้บนเซิร์ฟเวอร์ใดๆ รหัสเข้าใช้ (token) ของ Facebook, YouTube และ TikTok
+      เก็บอยู่ในไฟล์บนคอมพิวเตอร์ของเจ้าของโปรแกรมเท่านั้น</p>
+    <p>ลบข้อมูลได้ดังนี้</p>
+    <ol>
+      <li>ในโปรแกรม ไปที่หน้าตั้งค่า แล้วลบ Page access token และกด "ยกเลิก" การเชื่อมต่อแต่ละบัญชี หรือลบไฟล์ <code>data/settings.json</code> และ <code>data/tokens.json</code></li>
+      <li>ยกเลิกสิทธิ์ของแอปใน Facebook ที่ <a href="https://www.facebook.com/settings?tab=business_tools">การตั้งค่า → การผสานรวมธุรกิจ</a> แล้วลบ VDO Program</li>
+    </ol>
+    <p>ติดต่อขอความช่วยเหลือ: <a href="mailto:pairat3000@gmail.com">pairat3000@gmail.com</a></p>
+  </div>
+  <div class="card en">
+    <h1 style="font-size:24px">Data deletion instructions</h1>
+    <p>VDO Program does not store user data on any server. Facebook, YouTube and TikTok tokens are stored only in files on the owner's own computer.</p>
+    <ol>
+      <li>In the app's settings page, remove the Page access token and click "Disconnect" for each account, or delete <code>data/settings.json</code> and <code>data/tokens.json</code>.</li>
+      <li>Remove the app's access in Facebook at <a href="https://www.facebook.com/settings?tab=business_tools">Settings → Business Integrations</a> and remove VDO Program.</li>
+    </ol>
+    <p>Contact: <a href="mailto:pairat3000@gmail.com">pairat3000@gmail.com</a></p>
+  </div>
+  <p><a href="index.html">← กลับหน้าแรก / Home</a></p>
+</main>
+</body>
+</html>
